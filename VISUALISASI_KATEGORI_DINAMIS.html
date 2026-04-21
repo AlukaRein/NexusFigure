@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisasi Kategori Dinamis</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #bfe9e7 0%, #f5d5e0 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+        .header { 
+            background: linear-gradient(135deg, #8b6f47 0%, #a68968 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        .header h1 { 
+            font-size: 36px; 
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        .section { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 20px; 
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .section h2 { 
+            color: #2c3e50; 
+            font-size: 28px; 
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #8b6f47;
+        }
+        .flow-diagram {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .flow-box {
+            background: linear-gradient(135deg, #f9f6f2 0%, #fff5e6 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            min-width: 200px;
+            border: 3px solid #8b6f47;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .flow-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(139, 111, 71, 0.3);
+        }
+        .flow-box .icon {
+            font-size: 48px;
+            color: #8b6f47;
+            margin-bottom: 15px;
+        }
+        .flow-box h3 {
+            color: #2c3e50;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .flow-box p {
+            color: #6c757d;
+            font-size: 14px;
+        }
+        .arrow {
+            font-size: 36px;
+            color: #8b6f47;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(10px); }
+        }
+        .example-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #8b6f47;
+            margin: 20px 0;
+        }
+        .example-box h4 {
+            color: #8b6f47;
+            font-size: 18px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .code-block {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        .code-block .comment {
+            color: #95a5a6;
+        }
+        .code-block .keyword {
+            color: #3498db;
+        }
+        .code-block .string {
+            color: #2ecc71;
+        }
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .comparison-box {
+            padding: 20px;
+            border-radius: 15px;
+            border: 3px solid;
+        }
+        .comparison-box.before {
+            background: #ffebee;
+            border-color: #e74c3c;
+        }
+        .comparison-box.after {
+            background: #e8f5e9;
+            border-color: #4caf50;
+        }
+        .comparison-box h4 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .comparison-box.before h4 {
+            color: #c62828;
+        }
+        .comparison-box.after h4 {
+            color: #2e7d32;
+        }
+        .filter-demo {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .filter-btn {
+            padding: 12px 24px;
+            border: 2px solid #e9ecef;
+            background: #f8f9fa;
+            color: #2c3e50;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .filter-btn:hover {
+            border-color: #8b6f47;
+            background: #fff5e6;
+            transform: translateY(-2px);
+        }
+        .filter-btn.active {
+            background: linear-gradient(135deg, #8b6f47 0%, #a68968 100%);
+            color: white;
+            border-color: #8b6f47;
+        }
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        .checklist li {
+            padding: 12px 20px;
+            margin: 10px 0;
+            background: #f8f9fa;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+        }
+        .checklist li:hover {
+            background: #e9ecef;
+            transform: translateX(5px);
+        }
+        .checklist li i {
+            font-size: 20px;
+            color: #4caf50;
+        }
+        .alert {
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 600;
+        }
+        .alert.success {
+            background: #e8f5e9;
+            color: #2e7d32;
+            border: 3px solid #4caf50;
+        }
+        .alert i {
+            font-size: 32px;
+        }
+        @media (max-width: 768px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+            .flow-diagram {
+                flex-direction: column;
+            }
+            .arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-sync-alt"></i> Sistem Kategori Dinamis</h1>
+            <p>Integrasi Penuh: Kelola Kategori → Kelola Produk → Marketplace</p>
+        </div>
+
+        <div class="alert success">
+            <i class="fas fa-check-circle"></i>
+            <div>
+                <strong>Status: SELESAI & BERFUNGSI 100%</strong><br>
+                Semua perubahan kategori otomatis sinkron ke seluruh sistem!
+            </div>
+        </div>
+
+        <!-- Flow Diagram -->
+        <div class="section">
+            <h2><i class="fas fa-project-diagram"></i> Alur Integrasi</h2>
+            <div class="flow-diagram">
+                <div class="flow-box">
+                    <div class="icon"><i class="fas fa-tags"></i></div>
+                    <h3>Kelola Kategori</h3>
+                    <p>Tambah, Edit, Hapus<br>Atur Icon & Warna</p>
+                </div>
+                
+                <div class="arrow"><i class="fas fa-arrow-right"></i></div>
+                
+                <div class="flow-box">
+                    <div class="icon"><i class="fas fa-box"></i></div>
+                    <h3>Kelola Produk</h3>
+                    <p>Dropdown Kategori<br>Auto Update</p>
+                </div>
+                
+                <div class="arrow"><i class="fas fa-arrow-right"></i></div>
+                
+                <div class="flow-box">
+                    <div class="icon"><i class="fas fa-store"></i></div>
+                    <h3>Marketplace</h3>
+                    <p>Filter Kategori<br>Auto Update</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Comparison -->
+        <div class="section">
+            <h2><i class="fas fa-code-compare"></i> Perbandingan: Sebelum vs Sesudah</h2>
+            
+            <div class="comparison">
+                <div class="comparison-box before">
+                    <h4><i class="fas fa-times-circle"></i> SEBELUM (Hardcoded)</h4>
+                    <div class="code-block">
+<span class="comment">// Kategori hardcoded di HTML</span>
+<span class="keyword">&lt;button</span> data-category=<span class="string">"Marvel"</span><span class="keyword">&gt;</span>
+    <span class="keyword">&lt;i</span> class=<span class="string">"fas fa-mask"</span><span class="keyword">&gt;&lt;/i&gt;</span>
+    Marvel
+<span class="keyword">&lt;/button&gt;</span>
+<span class="keyword">&lt;button</span> data-category=<span class="string">"DC"</span><span class="keyword">&gt;</span>
+    <span class="keyword">&lt;i</span> class=<span class="string">"fas fa-book"</span><span class="keyword">&gt;&lt;/i&gt;</span>
+    DC
+<span class="keyword">&lt;/button&gt;</span>
+                    </div>
+                    <p style="color: #c62828; margin-top: 10px;">
+                        ❌ Harus edit kode manual<br>
+                        ❌ Tidak sinkron dengan database<br>
+                        ❌ Sulit maintenance
+                    </p>
+                </div>
+
+                <div class="comparison-box after">
+                    <h4><i class="fas fa-check-circle"></i> SESUDAH (Dinamis)</h4>
+                    <div class="code-block">
+<span class="comment">// Kategori dari database</span>
+<span class="keyword">&lt;?php foreach</span> ($categories <span class="keyword">as</span> $cat): <span class="keyword">?&gt;</span>
+    <span class="keyword">&lt;button</span> data-category=<span class="string">"&lt;?= $cat['nama'] ?&gt;"</span><span class="keyword">&gt;</span>
+        <span class="keyword">&lt;i</span> class=<span class="string">"fas &lt;?= $cat['icon'] ?&gt;"</span><span class="keyword">&gt;&lt;/i&gt;</span>
+        <span class="keyword">&lt;?=</span> $cat[<span class="string">'nama'</span>] <span class="keyword">?&gt;</span>
+    <span class="keyword">&lt;/button&gt;</span>
+<span class="keyword">&lt;?php endforeach; ?&gt;</span>
+                    </div>
+                    <p style="color: #2e7d32; margin-top: 10px;">
+                        ✅ Otomatis dari database<br>
+                        ✅ Sinkron real-time<br>
+                        ✅ Mudah maintenance
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Demo Filter -->
+        <div class="section">
+            <h2><i class="fas fa-filter"></i> Demo Filter Marketplace</h2>
+            <p style="margin-bottom: 20px; color: #6c757d;">
+                Filter kategori sekarang dinamis dengan icon dan warna dari database:
+            </p>
+            <div class="filter-demo">
+                <button class="filter-btn active">
+                    <i class="fas fa-star"></i>
+                    <span>Semua</span>
+                </button>
+                <button class="filter-btn">
+                    <i class="fas fa-mask" style="color: #e23636;"></i>
+                    <span>Marvel</span>
+                </button>
+                <button class="filter-btn">
+                    <i class="fas fa-book" style="color: #0476f2;"></i>
+                    <span>DC Comics</span>
+                </button>
+                <button class="filter-btn">
+                    <i class="fas fa-user-ninja" style="color: #ff6b9d;"></i>
+                    <span>Anime</span>
+                </button>
+                <button class="filter-btn">
+                    <i class="fas fa-gamepad" style="color: #9b59b6;"></i>
+                    <span>Games</span>
+                </button>
+                <button class="filter-btn">
+                    <i class="fas fa-film" style="color: #f39c12;"></i>
+                    <span>Movies</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="section">
+            <h2><i class="fas fa-star"></i> Fitur yang Diimplementasikan</h2>
+            <ul class="checklist">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Filter kategori di Marketplace otomatis dari database</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Dropdown kategori di Kelola Produk sinkron dengan Kelola Kategori</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Icon kategori dinamis dari database (Font Awesome)</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Warna kategori dinamis dari database</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Hanya kategori aktif yang ditampilkan</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Perubahan kategori langsung terlihat tanpa edit kode</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Validasi: kategori tidak bisa dihapus jika digunakan produk</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span>Smooth animation dan responsive design</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Example Scenarios -->
+        <div class="section">
+            <h2><i class="fas fa-lightbulb"></i> Contoh Skenario</h2>
+            
+            <div class="example-box">
+                <h4><i class="fas fa-plus-circle"></i> Skenario 1: Tambah Kategori Baru</h4>
+                <ol style="margin-left: 20px; line-height: 2;">
+                    <li>Admin buka <strong>Kelola Kategori</strong></li>
+                    <li>Tambah kategori "Superhero" dengan icon "fa-mask" dan warna #ff0000</li>
+                    <li>Klik "Tambah Kategori"</li>
+                    <li><strong>Hasil:</strong>
+                        <ul style="margin-left: 20px; margin-top: 10px;">
+                            <li>✅ Muncul di dropdown Kelola Produk</li>
+                            <li>✅ Muncul di filter Marketplace</li>
+                            <li>✅ Dengan icon mask merah</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="example-box">
+                <h4><i class="fas fa-edit"></i> Skenario 2: Nonaktifkan Kategori</h4>
+                <ol style="margin-left: 20px; line-height: 2;">
+                    <li>Admin edit kategori "Marvel"</li>
+                    <li>Ubah status menjadi "Nonaktif"</li>
+                    <li>Klik "Update Kategori"</li>
+                    <li><strong>Hasil:</strong>
+                        <ul style="margin-left: 20px; margin-top: 10px;">
+                            <li>✅ Hilang dari dropdown Kelola Produk</li>
+                            <li>✅ Hilang dari filter Marketplace</li>
+                            <li>✅ Produk Marvel tetap ada (tidak terhapus)</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="example-box">
+                <h4><i class="fas fa-trash"></i> Skenario 3: Hapus Kategori</h4>
+                <ol style="margin-left: 20px; line-height: 2;">
+                    <li>Admin klik "Hapus" pada kategori</li>
+                    <li><strong>Jika kategori digunakan produk:</strong>
+                        <ul style="margin-left: 20px; margin-top: 10px;">
+                            <li>❌ Tidak bisa dihapus</li>
+                            <li>⚠️ Notifikasi: "Kategori masih digunakan X produk"</li>
+                        </ul>
+                    </li>
+                    <li><strong>Jika kategori tidak digunakan:</strong>
+                        <ul style="margin-left: 20px; margin-top: 10px;">
+                            <li>✅ Berhasil dihapus</li>
+                            <li>✅ Hilang dari semua halaman</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Files Modified -->
+        <div class="section">
+            <h2><i class="fas fa-file-code"></i> File yang Dimodifikasi</h2>
+            <div class="example-box">
+                <h4><i class="fas fa-store"></i> pages/marketplace.php</h4>
+                <p style="margin-bottom: 10px;">Perubahan:</p>
+                <ul style="margin-left: 20px; line-height: 1.8;">
+                    <li>Tambah query untuk ambil kategori aktif dari database</li>
+                    <li>Filter kategori menggunakan PHP loop (dinamis)</li>
+                    <li>Icon dan warna dari database</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <h4><i class="fas fa-box"></i> admin/kelola-product.php</h4>
+                <p style="margin-bottom: 10px;">Perubahan:</p>
+                <ul style="margin-left: 20px; line-height: 1.8;">
+                    <li>Query kategori hanya ambil yang status 'aktif'</li>
+                    <li>Dropdown otomatis sinkron dengan kelola-kategori</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="section" style="text-align: center; background: linear-gradient(135deg, #f9f6f2 0%, #fff5e6 100%);">
+            <h2 style="border: none; justify-content: center;">
+                <i class="fas fa-check-double"></i> Kesimpulan
+            </h2>
+            <p style="font-size: 18px; color: #2c3e50; margin: 20px 0;">
+                Sistem kategori sekarang <strong>FULLY INTEGRATED</strong> dan <strong>DINAMIS</strong>!
+            </p>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 30px;">
+                <div style="text-align: center;">
+                    <div style="font-size: 48px; color: #4caf50; margin-bottom: 10px;">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <strong>No Manual Coding</strong>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 48px; color: #4caf50; margin-bottom: 10px;">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <strong>Auto Sync</strong>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 48px; color: #4caf50; margin-bottom: 10px;">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <strong>Real-Time Update</strong>
+                </div>
+            </div>
+            <p style="margin-top: 30px; color: #6c757d;">
+                <i class="fas fa-calendar"></i> Tanggal: 17 Desember 2025<br>
+                <i class="fas fa-check-circle"></i> Status: COMPLETED & TESTED<br>
+                <i class="fas fa-robot"></i> Developer: Kiro AI Assistant
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Demo filter interaction
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+╔══════════════════════════════════════════════════════════════════╗
+║              DEBUG TOOL ORDER STATUS - QUICK START              ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📅 TANGGAL: 17 Desember 2025
+✅ STATUS: SIAP DIGUNAKAN
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 CARA MENGGUNAKAN
+
+1. Buka di browser:
+   http://localhost/NexusFigure/debug_order_status.php
+
+2. Tool akan otomatis menampilkan:
+   ✅ Statistik order
+   ✅ Masalah yang terdeteksi
+   ✅ Detail semua order
+   ✅ Query kelola pesanan
+   ✅ Alur status yang benar
+   ✅ Tools perbaikan
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 FITUR UTAMA
+
+1. OVERVIEW STATISTIK
+   - Total orders
+   - Waiting payment
+   - Paid orders
+   - Pending orders
+   - Completed orders
+
+2. DETEKSI MASALAH OTOMATIS
+   ✅ Order paid + pending (NORMAL)
+   ⚠️ Order waiting payment (NORMAL)
+   ❌ Inkonsistensi status (BUG)
+
+3. DETAIL SEMUA ORDER
+   - Lihat 20 order terbaru
+   - Payment status
+   - Order status
+   - Customer info
+
+4. QUERY KELOLA PESANAN
+   - Lihat query yang digunakan
+   - Lihat hasil query
+   - Verifikasi order yang muncul
+
+5. TOOLS PERBAIKAN
+   - Perbaiki inkonsistensi status
+   - Simulasi pembayaran (testing)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 STATUS ORDER YANG BENAR
+
+1. Order Baru (Belum Dibayar)
+   payment_status: 'waiting_payment'
+   order_status: 'pending'
+   ❌ TIDAK muncul di kelola-pesanan
+
+2. Order Sudah Dibayar (Baru Masuk)
+   payment_status: 'paid'
+   order_status: 'pending'
+   ✅ MUNCUL di kelola-pesanan ← INI YANG BENAR!
+
+3. Order Diproses Admin
+   payment_status: 'paid'
+   order_status: 'processing' → 'shipped' → 'delivered'
+   ✅ MUNCUL di kelola-pesanan
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TOOLS PERBAIKAN
+
+1. PERBAIKI INKONSISTENSI
+   - Klik tombol "Perbaiki Inkonsistensi"
+   - Otomatis memperbaiki order bermasalah
+   - Update payment_status menjadi 'paid'
+
+2. SIMULASI PEMBAYARAN (TESTING)
+   - Pilih order waiting_payment
+   - Klik "Simulasi Bayar"
+   - Order berubah menjadi paid + pending
+   - Order muncul di kelola-pesanan
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ CATATAN PENTING
+
+✅ NORMAL:
+   - Order dengan status 'paid' + 'pending'
+     → Order baru masuk, belum diproses admin
+   
+   - Order dengan status 'waiting_payment' + 'pending'
+     → Order belum dibayar, tidak muncul di kelola-pesanan
+
+❌ TIDAK NORMAL (BUG):
+   - Order 'completed' tapi payment_status bukan 'paid'
+     → Gunakan tool "Perbaiki Inkonsistensi"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOKUMENTASI LENGKAP
+
+Baca file berikut untuk detail:
+→ PANDUAN_DEBUG_ORDER_STATUS.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ KESIMPULAN
+
+Debug tool ini membantu Anda:
+✅ Memahami status order dengan jelas
+✅ Mendeteksi masalah secara otomatis
+✅ Memperbaiki inkonsistensi dengan mudah
+✅ Testing pembayaran tanpa Midtrans
+✅ Monitoring order secara real-time
+
+Gunakan tool ini untuk memastikan semua order dalam kondisi normal!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,130 @@
+=== Login Attempts Log ===
+2025-12-09 02:51:33 - Account blocked: jokowi (ID: 6) - IP: ::1
+2025-12-09 02:59:45 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-09 03:00:54 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-09 03:05:37 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-09 04:38:47 - Account blocked: jokowi (ID: 6) - IP: ::1 - Reason: Admin blocked
+2025-12-09 04:40:30 - Account blocked: jokowi (ID: 6) - IP: ::1 - Reason: Admin blocked
+2025-12-09 04:40:48 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-09 07:36:34 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 1/5
+2025-12-09 07:36:46 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-09 07:43:09 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-09 23:15:44 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-09 23:15:53 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-11 07:23:13 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 1/5
+2025-12-11 07:23:20 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 2/5
+2025-12-11 07:23:43 - User not found: Hermawan@gmaill.com - IP: ::1
+2025-12-11 07:24:02 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-11 07:51:23 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 3/5
+2025-12-11 07:51:33 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-11 08:53:37 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-11 10:21:30 - Account blocked: jokowi (ID: 6) - IP: ::1 - Reason: Admin blocked
+2025-12-11 10:21:54 - Account blocked: jokowi (ID: 6) - IP: ::1 - Reason: Admin blocked
+2025-12-11 10:29:10 - Account blocked: jokowi (ID: 6) - IP: ::1 - Reason: Admin blocked
+2025-12-11 10:29:27 - Account blocked: jokowi (ID: 6) - IP: ::1 - Reason: Admin blocked
+2025-12-11 10:31:10 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-11 10:46:27 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-11 11:17:30 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-11 11:18:34 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-11 11:51:40 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-11 11:53:27 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-11 12:57:59 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-11 13:51:53 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-11 23:32:01 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-12 00:09:38 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-12 02:06:38 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-12 02:08:10 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-12 03:29:20 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-12 10:37:56 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-14 05:13:46 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-14 08:08:42 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-14 08:09:06 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-14 10:04:53 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-14 11:02:59 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-14 15:15:43 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-14 15:16:11 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-14 15:17:02 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-14 15:17:19 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-14 15:17:55 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 01:54:50 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 04:40:04 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 04:41:30 - Login failed: rachman (User ID: 7) - IP: ::1 - Attempt: 1/5
+2025-12-15 04:41:37 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 06:26:16 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 06:29:31 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 06:46:50 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 06:47:19 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 06:53:45 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 06:54:20 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 06:54:55 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 1/5
+2025-12-15 06:55:01 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 06:55:23 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 07:09:29 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 07:18:19 - Account blocked: hermawan (ID: 4) - IP: ::1 - Reason: Admin blocked
+2025-12-15 07:18:31 - Account blocked: hermawan (ID: 4) - IP: ::1 - Reason: Admin blocked
+2025-12-15 07:18:57 - Account blocked: hermawan (ID: 4) - IP: ::1 - Reason: Admin blocked
+2025-12-15 07:19:31 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 07:19:45 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-15 07:20:34 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 07:23:14 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 12:53:06 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 14:29:08 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 21:14:01 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 21:14:18 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 21:14:43 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 21:15:02 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 21:39:18 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 21:39:50 - Login failed: Hermawan@gmail.com (User ID: 4) - IP: ::1 - Attempt: 1/5
+2025-12-15 21:39:56 - Login success: hermawan (ID: 4) - IP: ::1
+2025-12-15 21:40:11 - Login failed: Hermawan@gmail.com (User ID: 4) - IP: ::1 - Attempt: 1/5
+2025-12-15 21:40:12 - Login failed: Hermawan@gmail.com (User ID: 4) - IP: ::1 - Attempt: 2/5
+2025-12-15 21:40:12 - Login failed: Hermawan@gmail.com (User ID: 4) - IP: ::1 - Attempt: 3/5
+2025-12-15 21:41:05 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 21:42:00 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 21:42:17 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-15 22:01:46 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-15 22:02:05 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 01:25:09 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 01:43:25 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 02:13:21 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 02:36:05 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 02:36:28 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 1/5
+2025-12-16 02:36:36 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 03:40:59 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 03:56:51 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 04:03:44 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 04:04:25 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 04:26:41 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 04:27:19 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 04:42:32 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 04:45:48 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 05:03:33 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 06:17:36 - User not found: RachmanAria - IP: ::1
+2025-12-16 06:17:47 - User not found: Rachmanaria - IP: ::1
+2025-12-16 06:20:43 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 06:27:12 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 06:30:48 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 06:33:27 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 07:00:12 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 08:57:53 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 1/5
+2025-12-16 08:58:00 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 09:09:52 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 09:26:25 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 09:28:17 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 09:36:14 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 09:37:51 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 12:27:55 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 12:39:11 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 12:42:48 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 12:44:40 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 12:45:03 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 12:45:28 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 13:09:53 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 13:10:08 - Login failed: Aria (User ID: 5) - IP: ::1 - Attempt: 1/5
+2025-12-16 13:10:14 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-16 13:10:38 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-16 21:18:30 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-17 00:21:26 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-17 00:32:46 - Login success: Rachman (ID: 7) - IP: ::1
+2025-12-17 06:19:55 - Login success: Aria (ID: 5) - IP: ::1
+2025-12-17 08:08:58 - Login success: Aria (ID: 5) - IP: ::1

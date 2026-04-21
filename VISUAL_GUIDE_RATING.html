@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Guide - Rating Integration</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .header p {
+            color: #6c757d;
+            font-size: 18px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            font-size: 28px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        .card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-color: #667eea;
+        }
+
+        .card h3 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .mockup {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+
+        .mockup-header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px 8px 0 0;
+            margin: -20px -20px 15px -20px;
+            font-weight: 600;
+        }
+
+        .rating-display {
+            background: #fff9e6;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+            margin: 10px 0;
+        }
+
+        .stars {
+            color: #ffc107;
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        .review-text {
+            color: #495057;
+            font-style: italic;
+            margin: 10px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .flow-diagram {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .flow-box {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            font-weight: 600;
+            text-align: center;
+            min-width: 180px;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .flow-arrow {
+            font-size: 32px;
+            color: #667eea;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 12px 15px;
+            margin: 8px 0;
+            background: white;
+            border-radius: 10px;
+            border-left: 4px solid #28a745;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .feature-list li i {
+            color: #28a745;
+            font-size: 20px;
+        }
+
+        .code-block {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #856404;
+            font-weight: 600;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin: 5px;
+        }
+
+        .badge-success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .badge-info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .badge-warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .screenshot-placeholder {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border: 2px dashed #dee2e6;
+            border-radius: 10px;
+            padding: 60px 20px;
+            text-align: center;
+            color: #6c757d;
+            margin: 15px 0;
+        }
+
+        .screenshot-placeholder i {
+            font-size: 48px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .flow-diagram {
+                flex-direction: column;
+            }
+
+            .flow-arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1><i class="fas fa-star"></i> Visual Guide: Rating Integration</h1>
+            <p>Panduan visual untuk fitur rating di Kelola Pesanan & Product Page</p>
+            <div style="margin-top: 20px;">
+                <span class="badge badge-success"><i class="fas fa-check"></i> Kelola Pesanan</span>
+                <span class="badge badge-success"><i class="fas fa-check"></i> Product Page</span>
+                <span class="badge badge-info"><i class="fas fa-code"></i> API Integration</span>
+            </div>
+        </div>
+
+        <!-- Flow Diagram -->
+        <div class="section">
+            <h2><i class="fas fa-project-diagram"></i> Alur Sistem</h2>
+            
+            <div class="flow-diagram">
+                <div class="flow-box">
+                    <i class="fas fa-user" style="font-size: 32px; display: block; margin-bottom: 10px;"></i>
+                    Customer<br>Beri Rating
+                </div>
+                <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="flow-box">
+                    <i class="fas fa-database" style="font-size: 32px; display: block; margin-bottom: 10px;"></i>
+                    Database<br>Tabel Ratings
+                </div>
+                <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="flow-box">
+                    <i class="fas fa-code" style="font-size: 32px; display: block; margin-bottom: 10px;"></i>
+                    API<br>Get Ratings
+                </div>
+            </div>
+
+            <div class="flow-diagram" style="margin-top: 30px;">
+                <div class="flow-box" style="background: linear-gradient(135deg, #28a745, #20c997);">
+                    <i class="fas fa-shopping-cart" style="font-size: 32px; display: block; margin-bottom: 10px;"></i>
+                    Admin<br>Kelola Pesanan
+                </div>
+                <div class="flow-box" style="background: linear-gradient(135deg, #17a2b8, #138496);">
+                    <i class="fas fa-box" style="font-size: 32px; display: block; margin-bottom: 10px;"></i>
+                    Customer<br>Product Page
+                </div>
+            </div>
+        </div>
+
+        <!-- Kelola Pesanan -->
+        <div class="section">
+            <h2><i class="fas fa-shopping-cart"></i> 1. Kelola Pesanan (Admin)</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3><i class="fas fa-eye"></i> Tampilan Rating</h3>
+                    
+                    <div class="mockup">
+                        <div class="mockup-header">
+                            <i class="fas fa-receipt"></i> Order #0123
+                        </div>
+                        
+                        <div style="margin-bottom: 15px;">
+                            <strong>Pelanggan:</strong> John Doe<br>
+                            <strong>Email:</strong> john@example.com<br>
+                            <strong>Total:</strong> Rp 250.000
+                        </div>
+                        
+                        <div class="rating-display">
+                            <div style="font-weight: 600; color: #6c757d; margin-bottom: 10px;">
+                                Rating & Ulasan
+                            </div>
+                            <div class="stars">
+                                ⭐⭐⭐⭐⭐ <span style="color: #f57c00; font-weight: 600;">5/5</span>
+                                <span style="color: #6c757d; font-size: 12px; margin-left: 10px;">
+                                    <i class="far fa-calendar"></i> 15 Des 2025
+                                </span>
+                            </div>
+                            <div class="review-text">
+                                "Produk sangat bagus, packaging rapi, pengiriman cepat. Recommended!"
+                            </div>
+                            <div style="color: #6c757d; font-size: 12px; margin-top: 8px;">
+                                <i class="fas fa-box"></i> Naruto Uzumaki Figure
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-info-circle"></i> Informasi</h3>
+                    
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Hanya tampil untuk order <span class="highlight">completed/delivered</span></span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Menampilkan rating bintang 1-5</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Menampilkan teks ulasan customer</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Menampilkan tanggal rating</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Menampilkan nama produk</span>
+                        </li>
+                    </ul>
+
+                    <div style="margin-top: 20px; padding: 15px; background: #d1ecf1; border-radius: 10px; color: #0c5460;">
+                        <i class="fas fa-lightbulb"></i> <strong>Tip:</strong> Jika belum ada rating, akan tampil pesan "Belum ada rating dari customer"
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-block">
+// Query untuk mengambil rating<br>
+$ratingQuery = $conn->query("<br>
+&nbsp;&nbsp;&nbsp;&nbsp;SELECT r.rating, r.review, r.created_at, p.nama_produk<br>
+&nbsp;&nbsp;&nbsp;&nbsp;FROM ratings r<br>
+&nbsp;&nbsp;&nbsp;&nbsp;LEFT JOIN produk p ON r.id_produk = p.id_produk<br>
+&nbsp;&nbsp;&nbsp;&nbsp;WHERE r.id_order = {$order['id_order']}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;LIMIT 1<br>
+");
+            </div>
+        </div>
+
+        <!-- Product Page -->
+        <div class="section">
+            <h2><i class="fas fa-box"></i> 2. Product Page</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3><i class="fas fa-chart-bar"></i> Rating Summary</h3>
+                    
+                    <div class="mockup">
+                        <div class="mockup-header">
+                            <i class="fas fa-star"></i> Rating & Ulasan
+                        </div>
+                        
+                        <div style="display: flex; gap: 30px; align-items: center; flex-wrap: wrap;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 48px; font-weight: 700; color: #2c3e50;">4.8</div>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <div style="color: #6c757d; font-size: 14px;">58 ulasan</div>
+                            </div>
+                            
+                            <div style="flex: 1; min-width: 250px;">
+                                <div style="margin: 8px 0; display: flex; align-items: center; gap: 10px;">
+                                    <span style="width: 60px;">5 ⭐</span>
+                                    <div style="flex: 1; height: 8px; background: #e0e0e0; border-radius: 4px; overflow: hidden;">
+                                        <div style="width: 78%; height: 100%; background: linear-gradient(90deg, #ffc107, #ff9800);"></div>
+                                    </div>
+                                    <span style="width: 40px; text-align: right;">45</span>
+                                </div>
+                                <div style="margin: 8px 0; display: flex; align-items: center; gap: 10px;">
+                                    <span style="width: 60px;">4 ⭐</span>
+                                    <div style="flex: 1; height: 8px; background: #e0e0e0; border-radius: 4px; overflow: hidden;">
+                                        <div style="width: 21%; height: 100%; background: linear-gradient(90deg, #ffc107, #ff9800);"></div>
+                                    </div>
+                                    <span style="width: 40px; text-align: right;">12</span>
+                                </div>
+                                <div style="margin: 8px 0; display: flex; align-items: center; gap: 10px;">
+                                    <span style="width: 60px;">3 ⭐</span>
+                                    <div style="flex: 1; height: 8px; background: #e0e0e0; border-radius: 4px; overflow: hidden;">
+                                        <div style="width: 2%; height: 100%; background: linear-gradient(90deg, #ffc107, #ff9800);"></div>
+                                    </div>
+                                    <span style="width: 40px; text-align: right;">1</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-comments"></i> Daftar Ulasan</h3>
+                    
+                    <div class="mockup">
+                        <div style="border: 2px solid #f0f0f0; border-radius: 12px; padding: 15px; margin: 10px 0;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                <div>
+                                    <div style="font-weight: 600; color: #2c3e50; margin-bottom: 5px;">
+                                        <i class="fas fa-user-circle" style="color: #8b6f47;"></i> John Doe
+                                    </div>
+                                    <div class="stars" style="font-size: 14px;">
+                                        ⭐⭐⭐⭐⭐ <span style="color: #f57c00; font-weight: 600;">5/5</span>
+                                    </div>
+                                </div>
+                                <div style="text-align: right; color: #6c757d; font-size: 12px;">
+                                    <div><i class="far fa-calendar"></i> 15 Des 2025</div>
+                                    <div><i class="fas fa-receipt"></i> #ORD-12345</div>
+                                </div>
+                            </div>
+                            <div class="review-text">
+                                "Produk sangat bagus, packaging rapi, pengiriman cepat. Recommended!"
+                            </div>
+                        </div>
+                        
+                        <div style="border: 2px solid #f0f0f0; border-radius: 12px; padding: 15px; margin: 10px 0;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                <div>
+                                    <div style="font-weight: 600; color: #2c3e50; margin-bottom: 5px;">
+                                        <i class="fas fa-user-circle" style="color: #8b6f47;"></i> Jane Smith
+                                    </div>
+                                    <div class="stars" style="font-size: 14px;">
+                                        ⭐⭐⭐⭐☆ <span style="color: #f57c00; font-weight: 600;">4/5</span>
+                                    </div>
+                                </div>
+                                <div style="text-align: right; color: #6c757d; font-size: 12px;">
+                                    <div><i class="far fa-calendar"></i> 14 Des 2025</div>
+                                    <div><i class="fas fa-receipt"></i> #ORD-12344</div>
+                                </div>
+                            </div>
+                            <div class="review-text">
+                                "Kualitas bagus, sesuai deskripsi. Pengiriman agak lama tapi worth it!"
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-block">
+// JavaScript untuk load ratings<br>
+fetch('/NexusFigure/API/get_product_ratings.php?product_id=' + productId)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;.then(response => response.json())<br>
+&nbsp;&nbsp;&nbsp;&nbsp;.then(data => {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;displayRatingSummary(data.stats);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;displayReviews(data.reviews);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;});
+            </div>
+        </div>
+
+        <!-- API -->
+        <div class="section">
+            <h2><i class="fas fa-code"></i> 3. API Endpoint</h2>
+            
+            <div class="card">
+                <h3><i class="fas fa-link"></i> get_product_ratings.php</h3>
+                
+                <div style="margin: 20px 0;">
+                    <div style="background: #f8f9fa; padding: 15px; border-radius: 10px; margin: 10px 0;">
+                        <strong>URL:</strong> <code style="background: #e9ecef; padding: 5px 10px; border-radius: 5px;">/NexusFigure/API/get_product_ratings.php</code>
+                    </div>
+                    
+                    <div style="background: #f8f9fa; padding: 15px; border-radius: 10px; margin: 10px 0;">
+                        <strong>Parameter:</strong> <code style="background: #e9ecef; padding: 5px 10px; border-radius: 5px;">product_id</code> (GET)
+                    </div>
+                    
+                    <div style="background: #f8f9fa; padding: 15px; border-radius: 10px; margin: 10px 0;">
+                        <strong>Response:</strong>
+                        <div class="code-block" style="margin-top: 10px;">
+{<br>
+&nbsp;&nbsp;"success": true,<br>
+&nbsp;&nbsp;"product_id": 1,<br>
+&nbsp;&nbsp;"stats": {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"total_reviews": 58,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"avg_rating": 4.8,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"rating_distribution": {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"5": 45, "4": 12, "3": 1, "2": 0, "1": 0<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;"reviews": [...]<br>
+}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testing -->
+        <div class="section">
+            <h2><i class="fas fa-flask"></i> 4. Testing</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3><i class="fas fa-vial"></i> File Test</h3>
+                    
+                    <div style="background: #d4edda; padding: 20px; border-radius: 10px; color: #155724; margin: 15px 0;">
+                        <i class="fas fa-file-code" style="font-size: 32px; display: block; margin-bottom: 10px;"></i>
+                        <strong>tests/test_rating_integration.php</strong>
+                    </div>
+                    
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Cek tabel ratings</li>
+                        <li><i class="fas fa-check"></i> Cek pesanan dengan rating</li>
+                        <li><i class="fas fa-check"></i> Cek produk dengan rating</li>
+                        <li><i class="fas fa-check"></i> Test API endpoint</li>
+                        <li><i class="fas fa-check"></i> Cek file integration</li>
+                    </ul>
+                    
+                    <a href="/NexusFigure/tests/test_rating_integration.php" 
+                       style="display: inline-block; margin-top: 15px; padding: 12px 25px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; text-decoration: none; border-radius: 10px; font-weight: 600;"
+                       target="_blank">
+                        <i class="fas fa-play"></i> Jalankan Test
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-clipboard-check"></i> Manual Testing</h3>
+                    
+                    <div style="background: #fff3cd; padding: 20px; border-radius: 10px; color: #856404; margin: 15px 0;">
+                        <strong>Langkah-langkah:</strong>
+                        <ol style="margin: 15px 0 0 20px; line-height: 2;">
+                            <li>Login sebagai customer</li>
+                            <li>Beli produk & selesaikan transaksi</li>
+                            <li>Beri rating di Purchase History</li>
+                            <li>Login sebagai admin</li>
+                            <li>Cek Kelola Pesanan</li>
+                            <li>Cek Product Page</li>
+                        </ol>
+                    </div>
+                    
+                    <div style="margin-top: 20px;">
+                        <a href="/NexusFigure/admin/kelola-pesanan.php" 
+                           style="display: inline-block; margin: 5px; padding: 10px 20px; background: #28a745; color: white; text-decoration: none; border-radius: 8px; font-weight: 600;"
+                           target="_blank">
+                            <i class="fas fa-shopping-cart"></i> Kelola Pesanan
+                        </a>
+                        <a href="/NexusFigure/pages/marketplace.php" 
+                           style="display: inline-block; margin: 5px; padding: 10px 20px; background: #17a2b8; color: white; text-decoration: none; border-radius: 8px; font-weight: 600;"
+                           target="_blank">
+                            <i class="fas fa-store"></i> Marketplace
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="section">
+            <h2><i class="fas fa-check-circle"></i> Summary</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                <div style="background: linear-gradient(135deg, #28a745, #20c997); color: white; padding: 30px; border-radius: 15px; text-align: center;">
+                    <i class="fas fa-shopping-cart" style="font-size: 48px; margin-bottom: 15px;"></i>
+                    <h3 style="margin-bottom: 10px;">Kelola Pesanan</h3>
+                    <p>Admin dapat melihat rating & ulasan per order</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #17a2b8, #138496); color: white; padding: 30px; border-radius: 15px; text-align: center;">
+                    <i class="fas fa-box" style="font-size: 48px; margin-bottom: 15px;"></i>
+                    <h3 style="margin-bottom: 10px;">Product Page</h3>
+                    <p>Customer dapat melihat semua rating produk</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 30px; border-radius: 15px; text-align: center;">
+                    <i class="fas fa-code" style="font-size: 48px; margin-bottom: 15px;"></i>
+                    <h3 style="margin-bottom: 10px;">API Integration</h3>
+                    <p>Terintegrasi dengan API get_product_ratings.php</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 30px; padding: 25px; background: linear-gradient(135deg, #d4edda, #c3e6cb); border-radius: 15px; text-align: center;">
+                <i class="fas fa-check-circle" style="font-size: 64px; color: #28a745; margin-bottom: 15px;"></i>
+                <h2 style="color: #155724; margin-bottom: 10px;">Implementasi Selesai!</h2>
+                <p style="color: #155724; font-size: 18px;">Fitur rating berhasil diintegrasikan dengan Kelola Pesanan dan Product Page</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

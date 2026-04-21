@@ -1,0 +1,95 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           PERBAIKAN KELOLA PESANAN - RINGKASAN CEPAT            ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📅 TANGGAL: 17 Desember 2025
+✅ STATUS: SELESAI DIPERBAIKI
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 MASALAH YANG DIPERBAIKI
+
+❌ SEBELUM:
+   - Kelola-pesanan menampilkan SEMUA order (termasuk yang belum dibayar)
+   - Order dengan status "waiting_payment" muncul di list
+   - Admin bingung karena ada order yang belum dibayar
+   - Statistik tidak akurat
+
+✅ SESUDAH:
+   - Kelola-pesanan HANYA menampilkan order yang SUDAH DIBAYAR
+   - Order "waiting_payment" TIDAK muncul di default view
+   - Admin hanya lihat order yang siap diproses
+   - Statistik akurat (hanya menghitung order paid)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 ALUR STATUS ORDER YANG BENAR
+
+1. Customer Checkout
+   ├─ payment_status: 'waiting_payment'
+   └─ order_status: 'pending'
+   ❌ TIDAK MUNCUL di kelola-pesanan
+
+2. Customer Bayar (via Midtrans)
+   ├─ payment_status: 'paid' ✅
+   └─ order_status: 'pending' ✅
+   ✅ MUNCUL di kelola-pesanan dengan status "Pending"
+
+3. Admin Proses Order
+   ├─ payment_status: 'paid' (tetap)
+   └─ order_status: 'pending' → 'processing' → 'shipped' → 'delivered'
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 PERUBAHAN TEKNIS
+
+File: admin/kelola-pesanan.php
+
+1. Filter Default Query:
+   SEBELUM: WHERE order_status NOT IN ('cancelled')
+   SESUDAH: WHERE payment_status = 'paid' AND order_status NOT IN ('cancelled')
+
+2. Statistik:
+   SEBELUM: Menghitung semua order
+   SESUDAH: Hanya menghitung order dengan payment_status = 'paid'
+
+3. Filter Status:
+   - Pending: payment_status = 'paid' AND order_status = 'pending'
+   - Processing: payment_status = 'paid' AND order_status = 'processing'
+   - Completed: payment_status = 'paid' AND order_status = 'delivered'
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🧪 CARA TESTING
+
+1. Jalankan test file:
+   php tests/test_kelola_pesanan_fix.php > test_kelola_result.html
+
+2. Buka test_kelola_result.html di browser
+
+3. Verifikasi:
+   ✅ Order unpaid tidak muncul di kelola-pesanan
+   ✅ Order paid muncul di kelola-pesanan
+   ✅ Statistik hanya menghitung order paid
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOKUMENTASI LENGKAP
+
+Baca file berikut untuk detail lengkap:
+→ PERBAIKAN_KELOLA_PESANAN.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ KESIMPULAN
+
+Perbaikan berhasil! Sekarang kelola-pesanan hanya menampilkan order
+yang sudah dibayar dan siap diproses oleh admin.
+
+Status setelah pembayaran:
+- payment_status: 'paid' ✅
+- order_status: 'pending' ✅ (menunggu admin proses)
+
+Admin kemudian bisa mengubah order_status sesuai progress pengiriman.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

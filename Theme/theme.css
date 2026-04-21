@@ -1,0 +1,193 @@
+/**
+ * Theme System - CSS Variables
+ * Nexus Figura Shop
+ */
+
+:root {
+    /* Light Mode (Default) */
+    --bg-gradient-start: #a8edea;
+    --bg-gradient-end: #fed6e3;
+    --bg-surface: #ffffff;
+    --text-primary: #333333;
+    --text-secondary: #666666;
+    --border-color: #e0e0e0;
+    --item-bg: #f9f9f9;
+    --hover-bg: #f0f0f0;
+    
+    /* Brand Colors */
+    --primary: #bb773cff;
+    --primary-dark: #8d6749ff;
+    
+    /* Status Colors */
+    --success: #4caf50;
+    --warning: #ff9800;
+    --danger: #e74c3c;
+    --info: #2196f3;
+    
+    /* Component Specific */
+    --toggle-bg: #cccccc;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+    --shadow-lg: 0 8px 24px rgba(0,0,0,0.15);
+    
+    /* Danger Zone */
+    --danger-bg: #fff5f5;
+    --danger-border: #ffcdd2;
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.4s ease;
+}
+
+/* Dark Mode Override */
+body.dark {
+    --bg-gradient-start: #1a1a2e;
+    --bg-gradient-end: #16213e;
+    --bg-surface: #0f3460;
+    --text-primary: #e4e4e4;
+    --text-secondary: #b8b8b8;
+    --border-color: #2d3561;
+    --item-bg: #1a1f3a;
+    --hover-bg: #233155;
+    
+    --primary: #fed6e3;
+    --primary-dark: #fca5ba;
+    
+    --toggle-bg: #555555;
+    --success: #81c784;
+    --danger: #e57373;
+    
+    --danger-bg: #3d1f1f;
+    --danger-border: #5c2828;
+    
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+    --shadow-lg: 0 8px 24px rgba(0,0,0,0.5);
+}
+
+/* Smooth transitions for theme changes */
+* {
+    transition: background-color var(--transition-normal), 
+                color var(--transition-normal), 
+                border-color var(--transition-normal);
+}
+
+/* Prevent transition on page load */
+.preload * {
+    transition: none !important;
+}
+
+/* Utility Classes */
+.bg-surface {
+    background: var(--bg-surface);
+}
+
+.text-primary {
+    color: var(--text-primary);
+}
+
+.text-secondary {
+    color: var(--text-secondary);
+}
+
+.border-color {
+    border-color: var(--border-color);
+}
+
+/* Button Variants */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+}
+
+.btn-success {
+    background: var(--success);
+    color: white;
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: white;
+}
+
+.btn-info {
+    background: var(--info);
+    color: white;
+}
+
+/* Card Styles */
+.card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-normal);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* Input Styles */
+input, select, textarea {
+    background: var(--item-bg);
+    color: var(--text-primary);
+    border: 2px solid var(--border-color);
+    transition: all var(--transition-fast);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: var(--bg-surface);
+}
+
+/* Link Styles */
+a {
+    color: var(--primary);
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--item-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}
+
+/* Selection */
+::selection {
+    background: var(--primary);
+    color: white;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+    :root {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 1920px) {
+    :root {
+        font-size: 18px;
+    }
+}
