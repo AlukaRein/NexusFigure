@@ -1,0 +1,238 @@
+═══════════════════════════════════════════════════════════════
+  ✅ VISUALISASI: URUTAN KATEGORI
+═══════════════════════════════════════════════════════════════
+
+📊 LOGIKA PENGURUTAN:
+
+1. Kategori Normal → Urut Alfabetis (A-Z)
+2. "Others/Lainnya" → Selalu di Paling Bawah
+
+───────────────────────────────────────────────────────────────
+
+🎯 CONTOH URUTAN:
+
+┌─────────────────────────────────────────────────────────────┐
+│                    FILTER MARKETPLACE                       │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐      │
+│  │⭐ Semua │  │🥷 Anime │  │📖 DC    │  │🎮 Games │      │
+│  └─────────┘  └─────────┘  └─────────┘  └─────────┘      │
+│                                                             │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐                    │
+│  │🎭 Marvel│  │🎬 Movies│  │📺 Others│                    │
+│  └─────────┘  └─────────┘  └─────────┘                    │
+│                              ↑                              │
+│                         Selalu di bawah                     │
+└─────────────────────────────────────────────────────────────┘
+
+───────────────────────────────────────────────────────────────
+
+📋 DETAIL URUTAN:
+
+Posisi 1: [⭐ Semua]        ← Tombol khusus (selalu pertama)
+         ─────────────────────────────────────────────────────
+Posisi 2: [🥷 Anime]        ← Alfabetis: A
+Posisi 3: [📖 DC]           ← Alfabetis: D
+Posisi 4: [🎮 Games]        ← Alfabetis: G
+Posisi 5: [🎭 Marvel]       ← Alfabetis: M
+Posisi 6: [🎬 Movies]       ← Alfabetis: M
+         ─────────────────────────────────────────────────────
+Posisi 7: [📺 Others]       ← Selalu di bawah (Others)
+Posisi 8: [📦 Lainnya]      ← Selalu di bawah (Lainnya)
+
+───────────────────────────────────────────────────────────────
+
+🔄 PERBANDINGAN:
+
+SEBELUM (Tanpa Sorting Khusus):
+┌──────────────────────────────────────────────────────────┐
+│ [Semua] [Anime] [DC] [Lainnya] [Marvel] [Movies] [Others]│
+│                       ↑ Salah! Lainnya di tengah          │
+└──────────────────────────────────────────────────────────┘
+
+SESUDAH (Dengan Sorting Khusus):
+┌──────────────────────────────────────────────────────────┐
+│ [Semua] [Anime] [DC] [Marvel] [Movies] [Lainnya] [Others]│
+│                                         ↑ Benar! Di bawah │
+└──────────────────────────────────────────────────────────┘
+
+───────────────────────────────────────────────────────────────
+
+🎨 SKENARIO BERBEDA:
+
+SKENARIO 1: Kategori Standar
+┌──────────────────────────────────────────────────────────┐
+│ Database:                                                │
+│ - Marvel                                                 │
+│ - DC                                                     │
+│ - Anime                                                  │
+│                                                          │
+│ Hasil:                                                   │
+│ [Semua] [Anime] [DC] [Marvel]                           │
+│          ↑ A     ↑ D   ↑ M                              │
+└──────────────────────────────────────────────────────────┘
+
+SKENARIO 2: Ada "Others"
+┌──────────────────────────────────────────────────────────┐
+│ Database:                                                │
+│ - Marvel                                                 │
+│ - Others                                                 │
+│ - DC                                                     │
+│ - Anime                                                  │
+│                                                          │
+│ Hasil:                                                   │
+│ [Semua] [Anime] [DC] [Marvel] [Others]                  │
+│          ↑ A-M (Alfabetis) ↑   ↑ Selalu di bawah        │
+└──────────────────────────────────────────────────────────┘
+
+SKENARIO 3: Multiple "Others"
+┌──────────────────────────────────────────────────────────┐
+│ Database:                                                │
+│ - Marvel                                                 │
+│ - Others                                                 │
+│ - Lainnya                                                │
+│ - DC                                                     │
+│                                                          │
+│ Hasil:                                                   │
+│ [Semua] [DC] [Marvel] [Lainnya] [Others]                │
+│          ↑ Alfabetis ↑ ↑ Keduanya di bawah ↑            │
+└──────────────────────────────────────────────────────────┘
+
+SKENARIO 4: Banyak Kategori
+┌──────────────────────────────────────────────────────────┐
+│ Database:                                                │
+│ - Zombie                                                 │
+│ - Marvel                                                 │
+│ - Others                                                 │
+│ - Anime                                                  │
+│ - DC                                                     │
+│ - Games                                                  │
+│                                                          │
+│ Hasil:                                                   │
+│ [Semua] [Anime] [DC] [Games] [Marvel] [Zombie] [Others] │
+│          ↑ A-Z (Alfabetis)                    ↑ Di bawah│
+└──────────────────────────────────────────────────────────┘
+
+───────────────────────────────────────────────────────────────
+
+🔍 DETEKSI "OTHERS":
+
+Query mendeteksi variasi nama (case insensitive):
+
+✅ "Others"     → Terdeteksi
+✅ "OTHERS"     → Terdeteksi
+✅ "others"     → Terdeteksi
+✅ "Lainnya"    → Terdeteksi
+✅ "LAINNYA"    → Terdeteksi
+✅ "Other"      → Terdeteksi
+✅ "Lain-lain"  → Terdeteksi
+
+❌ "Other Items" → TIDAK terdeteksi (beda kata)
+❌ "Miscellaneous" → TIDAK terdeteksi (belum ditambahkan)
+
+───────────────────────────────────────────────────────────────
+
+💻 KODE SQL:
+
+SELECT * FROM kategori 
+WHERE status_kategori = 'aktif' 
+ORDER BY 
+    CASE 
+        WHEN LOWER(nama_kategori) IN ('others', 'lainnya', 'other', 'lain-lain') 
+        THEN 1    ← "Others" dapat nilai 1 (belakang)
+        ELSE 0    ← Kategori normal dapat nilai 0 (depan)
+    END,
+    nama_kategori ASC  ← Dalam grup yang sama, urut alfabetis
+
+───────────────────────────────────────────────────────────────
+
+📊 FLOWCHART SORTING:
+
+                    ┌─────────────────┐
+                    │  Ambil Kategori │
+                    │   dari Database │
+                    └────────┬────────┘
+                             │
+                    ┌────────▼────────┐
+                    │ Cek Nama        │
+                    │ Kategori        │
+                    └────────┬────────┘
+                             │
+                ┌────────────┴────────────┐
+                │                         │
+        ┌───────▼────────┐       ┌───────▼────────┐
+        │ Nama = Others/ │       │ Nama = Kategori│
+        │ Lainnya?       │       │ Normal?        │
+        └───────┬────────┘       └───────┬────────┘
+                │                         │
+        ┌───────▼────────┐       ┌───────▼────────┐
+        │ Nilai = 1      │       │ Nilai = 0      │
+        │ (Belakang)     │       │ (Depan)        │
+        └───────┬────────┘       └───────┬────────┘
+                │                         │
+                └────────────┬────────────┘
+                             │
+                    ┌────────▼────────┐
+                    │ Urutkan:        │
+                    │ 1. Nilai (0→1)  │
+                    │ 2. Nama (A→Z)   │
+                    └────────┬────────┘
+                             │
+                    ┌────────▼────────┐
+                    │ Tampilkan di    │
+                    │ Marketplace     │
+                    └─────────────────┘
+
+───────────────────────────────────────────────────────────────
+
+✅ HASIL AKHIR:
+
+┌──────────────────────────────────────────────────────────────┐
+│                    FILTER KATEGORI                           │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  Grup 1: Tombol Khusus                                      │
+│  ┌─────────┐                                                │
+│  │⭐ Semua │  ← Selalu pertama (hardcoded)                  │
+│  └─────────┘                                                │
+│                                                              │
+│  Grup 2: Kategori Normal (Alfabetis A-Z)                    │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐       │
+│  │🥷 Anime │  │📖 DC    │  │🎮 Games │  │🎭 Marvel│       │
+│  └─────────┘  └─────────┘  └─────────┘  └─────────┘       │
+│                                                              │
+│  Grup 3: "Others" (Selalu di Bawah)                         │
+│  ┌─────────┐  ┌─────────┐                                  │
+│  │📦 Lainnya│  │📺 Others│                                  │
+│  └─────────┘  └─────────┘                                  │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+
+───────────────────────────────────────────────────────────────
+
+🎯 KEUNTUNGAN:
+
+✅ Kategori penting mudah ditemukan (di atas)
+✅ "Others" tidak menghalangi kategori utama
+✅ Urutan konsisten dan predictable
+✅ User experience lebih baik
+✅ Otomatis dari database (no manual sorting)
+
+───────────────────────────────────────────────────────────────
+
+📝 CATATAN:
+
+1. Tombol "Semua" selalu pertama (hardcoded di HTML)
+2. Kategori normal urut A-Z
+3. "Others/Lainnya" selalu di bawah
+4. Urutan sama di Marketplace dan Kelola Produk
+5. Case insensitive (OTHERS = others = Others)
+
+═══════════════════════════════════════════════════════════════
+
+Status: ✅ COMPLETED & TESTED
+Tanggal: 17 Desember 2025
+Developer: Kiro AI Assistant
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Akses Kelola Kategori</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #bfe9e7 0%, #f5d5e0 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 900px; 
+            margin: 0 auto; 
+            background: white; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header { 
+            background: linear-gradient(135deg, #8b6f47 0%, #a68968 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 { 
+            font-size: 36px; 
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        .header p { 
+            font-size: 18px; 
+            opacity: 0.9;
+        }
+        .content { 
+            padding: 40px;
+        }
+        .alert { 
+            background: #e8f5e9; 
+            border: 3px solid #4caf50; 
+            color: #2e7d32; 
+            padding: 20px; 
+            border-radius: 15px; 
+            margin-bottom: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .section { 
+            margin-bottom: 40px;
+        }
+        .section h2 { 
+            color: #2c3e50; 
+            font-size: 28px; 
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #8b6f47;
+        }
+        .method { 
+            background: #f8f9fa; 
+            padding: 25px; 
+            border-radius: 15px; 
+            margin-bottom: 20px;
+            border-left: 5px solid #8b6f47;
+        }
+        .method h3 { 
+            color: #8b6f47; 
+            font-size: 22px; 
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .method ol { 
+            margin-left: 25px;
+            line-height: 2;
+        }
+        .method li { 
+            font-size: 16px;
+            color: #495057;
+        }
+        .url-box { 
+            background: #2c3e50; 
+            color: #fff; 
+            padding: 20px; 
+            border-radius: 10px; 
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            margin: 15px 0;
+            text-align: center;
+            font-weight: bold;
+        }
+        .features { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .feature-card { 
+            background: white; 
+            border: 2px solid #e0e0e0; 
+            padding: 25px; 
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: #8b6f47;
+        }
+        .feature-card h4 { 
+            color: #8b6f47; 
+            font-size: 20px; 
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .feature-card p { 
+            color: #6c757d; 
+            line-height: 1.6;
+        }
+        .sidebar-visual { 
+            background: #2c3e50; 
+            color: white; 
+            padding: 30px; 
+            border-radius: 15px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+        }
+        .sidebar-visual .menu-item { 
+            padding: 12px 20px; 
+            margin: 8px 0; 
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 16px;
+        }
+        .sidebar-visual .menu-item.highlight { 
+            background: #8b6f47; 
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .btn-access { 
+            display: inline-block;
+            background: linear-gradient(135deg, #8b6f47 0%, #a68968 100%);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(139, 111, 71, 0.3);
+        }
+        .btn-access:hover { 
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(139, 111, 71, 0.4);
+        }
+        .test-steps { 
+            background: #fff3cd; 
+            border: 2px solid #ffc107; 
+            padding: 25px; 
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .test-steps h4 { 
+            color: #856404; 
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .test-steps ol { 
+            margin-left: 25px;
+            line-height: 2;
+        }
+        .footer { 
+            background: #f8f9fa; 
+            padding: 30px; 
+            text-align: center;
+            color: #6c757d;
+            border-top: 3px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-tags"></i> Panduan Akses Kelola Kategori</h1>
+            <p>Fitur Sudah Tersedia & Berfungsi!</p>
+        </div>
+
+        <div class="content">
+            <div class="alert">
+                <i class="fas fa-check-circle"></i> FITUR KELOLA KATEGORI SUDAH ADA & BERFUNGSI 100%!
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-map-signs"></i> Cara Mengakses</h2>
+                
+                <div class="method">
+                    <h3><i class="fas fa-bars"></i> Metode 1: Melalui Menu Sidebar</h3>
+                    <ol>
+                        <li>Login sebagai <strong>Admin</strong> atau <strong>Penjual</strong></li>
+                        <li>Buka halaman <strong>Kelola Produk</strong></li>
+                        <li>Lihat sidebar di sebelah kiri</li>
+                        <li>Klik menu <strong>"Kelola Kategori"</strong> (icon: 🏷️)</li>
+                    </ol>
+                </div>
+
+                <div class="method">
+                    <h3><i class="fas fa-link"></i> Metode 2: Akses Langsung via URL</h3>
+                    <p>Buka browser dan ketik URL berikut:</p>
+                    <div class="url-box">
+                        http://localhost/NexusFigure/admin/kelola-kategori.php
+                    </div>
+                    <p style="text-align: center; margin-top: 15px;">
+                        <a href="http://localhost/NexusFigure/admin/kelola-kategori.php" class="btn-access" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Buka Kelola Kategori Sekarang
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-eye"></i> Lokasi Menu di Sidebar</h2>
+                <p style="margin-bottom: 20px; color: #6c757d; font-size: 16px;">
+                    Menu <strong>"Kelola Kategori"</strong> terletak di sidebar antara "Kelola Produk" dan "Kelola Pesanan":
+                </p>
+                <div class="sidebar-visual">
+                    <div style="text-align: center; margin-bottom: 20px; font-size: 20px; font-weight: bold;">
+                        <i class="fas fa-store"></i> Admin Panel
+                    </div>
+                    <div class="menu-item">
+                        <i class="fas fa-chart-column"></i> Dashboard
+                    </div>
+                    <div class="menu-item">
+                        <i class="fas fa-list-check"></i> Kelola Produk
+                    </div>
+                    <div class="menu-item highlight">
+                        <i class="fas fa-tags"></i> Kelola Kategori ← KLIK DI SINI!
+                    </div>
+                    <div class="menu-item">
+                        <i class="fas fa-shopping-cart"></i> Kelola Pesanan
+                    </div>
+                    <div class="menu-item">
+                        <i class="fas fa-users"></i> Data Pelanggan
+                    </div>
+                    <div class="menu-item">
+                        <i class="fas fa-chart-line"></i> Laporan
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-star"></i> Fitur yang Tersedia</h2>
+                <div class="features">
+                    <div class="feature-card">
+                        <h4><i class="fas fa-plus-circle"></i> Tambah Kategori</h4>
+                        <p>Form lengkap untuk menambahkan kategori baru dengan nama, icon, warna, dan deskripsi.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4><i class="fas fa-edit"></i> Edit Kategori</h4>
+                        <p>Ubah data kategori existing termasuk status aktif/nonaktif.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4><i class="fas fa-trash"></i> Hapus Kategori</h4>
+                        <p>Hapus kategori dengan validasi (tidak bisa dihapus jika masih digunakan produk).</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4><i class="fas fa-chart-bar"></i> Statistik</h4>
+                        <p>Lihat total kategori, kategori aktif, dan jumlah produk per kategori.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-flask"></i> Test Cepat</h2>
+                <div class="test-steps">
+                    <h4><i class="fas fa-clipboard-check"></i> Langkah Testing:</h4>
+                    <ol>
+                        <li>Buka <code>http://localhost/NexusFigure/admin/kelola-kategori.php</code></li>
+                        <li>Isi form "Tambah Kategori Baru":
+                            <ul style="margin-left: 20px; margin-top: 10px;">
+                                <li>Nama: <strong>Test Kategori</strong></li>
+                                <li>Icon: <strong>fa-star</strong></li>
+                                <li>Warna: <strong>#ff0000</strong> (merah)</li>
+                            </ul>
+                        </li>
+                        <li>Klik tombol <strong>"Tambah Kategori"</strong></li>
+                        <li>Lihat notifikasi sukses: ✅ <em>Kategori 'Test Kategori' berhasil ditambahkan!</em></li>
+                        <li>Kategori baru akan muncul di tabel di bawah</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-question-circle"></i> Troubleshooting</h2>
+                <div class="method">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Jika Menu Tidak Muncul:</h3>
+                    <ol>
+                        <li>Pastikan sudah login sebagai <strong>Admin</strong> atau <strong>Penjual</strong></li>
+                        <li>Clear cache browser (Ctrl + Shift + Delete)</li>
+                        <li>Refresh halaman (F5 atau Ctrl + R)</li>
+                        <li>Coba logout dan login kembali</li>
+                    </ol>
+                </div>
+                <div class="method">
+                    <h3><i class="fas fa-bug"></i> Jika Halaman Error:</h3>
+                    <ol>
+                        <li>Pastikan XAMPP/server sudah running</li>
+                        <li>Cek koneksi database di <code>db.php</code></li>
+                        <li>Pastikan tabel <code>kategori</code> sudah ada di database</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p style="font-size: 18px; font-weight: bold; color: #2c3e50; margin-bottom: 10px;">
+                <i class="fas fa-check-double"></i> FITUR SUDAH LENGKAP & BERFUNGSI!
+            </p>
+            <p>Tidak perlu membuat fitur baru. Cukup akses melalui menu atau URL di atas.</p>
+            <p style="margin-top: 15px; font-size: 14px;">
+                <i class="fas fa-calendar"></i> Dibuat: 17 Desember 2025 | 
+                <i class="fas fa-check-circle"></i> Status: VERIFIED & WORKING
+            </p>
+        </div>
+    </div>
+</body>
+</html>

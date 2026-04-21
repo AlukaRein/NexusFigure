@@ -1,0 +1,288 @@
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - === ORDER PROCESS START ===
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - User ID: 4
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Raw input received, length: 282
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - JSON decoded successfully
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Database config loaded
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Midtrans config not found at: C:\xampp\htdocs\NexusFigure\API/../config/midtrans_config.php
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Database connected successfully
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Processing SINGLE PRODUCT checkout
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Single product - ID: 2, Qty: 1, Total: 358000
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - === ORDER ERROR ===
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - Error: Unknown column 'id_produk' in 'field list'
+[25-Nov-2025 09:47:02 Europe/Berlin] 2025-11-25 09:47:02 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 349
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - === ORDER PROCESS START ===
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - User ID: 4
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Raw input received, length: 282
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - JSON decoded successfully
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Database config loaded
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Midtrans config not found at: C:\xampp\htdocs\NexusFigure\API/../config/midtrans_config.php
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Database connected successfully
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Processing SINGLE PRODUCT checkout
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Single product - ID: 2, Qty: 1, Total: 358000
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - === ORDER ERROR ===
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - Error: Unknown column 'id_produk' in 'field list'
+[25-Nov-2025 09:47:18 Europe/Berlin] 2025-11-25 09:47:18 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 349
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - === ORDER PROCESS START ===
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - User ID: 4
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Raw input received, length: 277
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - JSON decoded successfully
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Database config loaded
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Midtrans config not found at: C:\xampp\htdocs\NexusFigure\API/../config/midtrans_config.php
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Database connected successfully
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - === ORDER ERROR ===
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - Error: Unknown column 'id_produk' in 'field list'
+[26-Nov-2025 07:39:11 Europe/Berlin] 2025-11-26 07:39:11 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 349
+[26-Nov-2025 07:41:51 Europe/Berlin] 2025-11-26 07:41:51 - === ORDER PROCESS START ===
+[26-Nov-2025 07:41:51 Europe/Berlin] 2025-11-26 07:41:51 - User ID: 4
+[26-Nov-2025 07:41:51 Europe/Berlin] 2025-11-26 07:41:51 - Raw input received, length: 0
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - === ORDER PROCESS START ===
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - User ID: 4
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Raw input received, length: 279
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - JSON decoded successfully
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Database config loaded
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Midtrans config not found at: C:\xampp\htdocs\NexusFigure\API/../config/midtrans_config.php
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Database connected successfully
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - === ORDER ERROR ===
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - Error: Unknown column 'id_produk' in 'field list'
+[26-Nov-2025 08:06:42 Europe/Berlin] 2025-11-26 08:06:42 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 349
+[26-Nov-2025 08:17:41 Europe/Berlin] PHP Warning:  Undefined global variable $_SESSION in C:\xampp\htdocs\NexusFigure\API\process_order.php on line 16
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - === ORDER PROCESS START ===
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - User ID: 4
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Raw input received, length: 278
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - JSON decoded successfully
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Database config loaded
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Midtrans config not found at: C:\xampp\htdocs\NexusFigure\API/../config/midtrans_config.php
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Database connected successfully
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - === ORDER ERROR ===
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - Error: Unknown column 'id_produk' in 'field list'
+[26-Nov-2025 08:17:41 Europe/Berlin] 2025-11-26 08:17:41 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 406
+[26-Nov-2025 08:27:27 Europe/Berlin] PHP Warning:  Undefined global variable $_SESSION in C:\xampp\htdocs\NexusFigure\API\process_order.php on line 16
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - === ORDER PROCESS START ===
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - User ID: 4
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Raw input received, length: 279
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - JSON decoded successfully
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Database config loaded
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Midtrans config not found at: C:\xampp\htdocs\NexusFigure\API/../config/midtrans_config.php
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Database connected successfully
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - === ORDER ERROR ===
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - Error: Unknown column 'full_name' in 'field list'
+[26-Nov-2025 08:27:27 Europe/Berlin] 2025-11-26 08:27:27 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 406
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - === ORDER PROCESS START ===
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - User ID: 4
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - Raw input received, length: 277
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - JSON decoded successfully
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - Database config loaded
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - Midtrans config not found
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - Database connected successfully
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - === ORDER ERROR ===
+[26-Nov-2025 08:48:27 Europe/Berlin] 2025-11-26 08:48:27 - Error: Field id_produk tidak boleh kosong
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - === ORDER PROCESS START ===
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - User ID: 4
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - Raw input received, length: 277
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - JSON decoded successfully
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - Database config loaded
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - Midtrans config not found
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - Database connected successfully
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - === ORDER ERROR ===
+[26-Nov-2025 08:49:00 Europe/Berlin] 2025-11-26 08:49:00 - Error: Field id_produk tidak boleh kosong
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - === ORDER PROCESS START ===
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - User ID: 4
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - Raw input received, length: 280
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - JSON decoded successfully
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - Database config loaded
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - Midtrans config not found
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - Database connected successfully
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - === ORDER ERROR ===
+[26-Nov-2025 08:56:45 Europe/Berlin] 2025-11-26 08:56:45 - Error: Field id_produk tidak boleh kosong
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - === ORDER PROCESS START ===
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - User ID: 4
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - Raw input received, length: 277
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - JSON decoded successfully
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - Database config loaded
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - Midtrans config not found
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - Database connected successfully
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - === ORDER ERROR ===
+[26-Nov-2025 09:06:10 Europe/Berlin] 2025-11-26 09:06:10 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - === ORDER PROCESS START ===
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - User ID: 4
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - Raw input received, length: 282
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - JSON decoded successfully
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - Database config loaded
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - Midtrans config not found
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - Database connected successfully
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - === ORDER ERROR ===
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:35:35 Europe/Berlin] 2025-11-26 09:35:35 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - === ORDER PROCESS START ===
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - User ID: 4
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - Raw input received, length: 283
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - JSON decoded successfully
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - Database config loaded
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - Midtrans config not found
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - Database connected successfully
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - === ORDER ERROR ===
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:36:53 Europe/Berlin] 2025-11-26 09:36:53 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - User ID: 4
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - Raw input received, length: 276
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - JSON decoded successfully
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - Database config loaded
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - Midtrans config not found
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - Database connected successfully
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - === ORDER ERROR ===
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:03 Europe/Berlin] 2025-11-26 09:39:03 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - User ID: 4
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Raw input received, length: 276
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - JSON decoded successfully
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Database config loaded
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Midtrans config not found
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Database connected successfully
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - === ORDER ERROR ===
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - User ID: 4
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Raw input received, length: 276
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - JSON decoded successfully
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Database config loaded
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Midtrans config not found
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Database connected successfully
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - === ORDER ERROR ===
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - User ID: 4
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Raw input received, length: 276
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - JSON decoded successfully
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Database config loaded
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Midtrans config not found
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Database connected successfully
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - === ORDER ERROR ===
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:04 Europe/Berlin] 2025-11-26 09:39:04 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - User ID: 4
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Raw input received, length: 276
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - JSON decoded successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database config loaded
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Midtrans config not found
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database connected successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER ERROR ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - User ID: 4
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Raw input received, length: 276
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - JSON decoded successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database config loaded
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Midtrans config not found
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database connected successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER ERROR ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - User ID: 4
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Raw input received, length: 276
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - JSON decoded successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database config loaded
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Midtrans config not found
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database connected successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER ERROR ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - User ID: 4
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Raw input received, length: 276
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - JSON decoded successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database config loaded
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Midtrans config not found
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database connected successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER ERROR ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - User ID: 4
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Raw input received, length: 276
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - JSON decoded successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database config loaded
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Midtrans config not found
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database connected successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER ERROR ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER PROCESS START ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - User ID: 4
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Raw input received, length: 276
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - JSON decoded successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database config loaded
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Midtrans config not found
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Database connected successfully
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - === ORDER ERROR ===
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - Error: Field id_produk tidak ditemukan
+[26-Nov-2025 09:39:05 Europe/Berlin] 2025-11-26 09:39:05 - File: C:\xampp\htdocs\NexusFigure\API\process_order.php Line: 289
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - === ORDER PROCESS START ===
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - User ID: 4
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Raw input: {"from_cart":false,"id_produk":2,"quantity":1,"full_name":"hermawan","email":"Hermawan@gmail.com","phone":"081340987263","address":"M","city":"Gresik","province":"Jawa Timur","postal_code":"61175","payment_method":"gopay","notes":"","total_price":358000,"shipping_cost":8000}
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - JSON decoded successfully
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Input keys: from_cart, id_produk, quantity, full_name, email, phone, address, city, province, postal_code, payment_method, notes, total_price, shipping_cost
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Database config loaded
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Midtrans config not found
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Database connected successfully
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Order created - ID: 1
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - Stock updated
+[26-Nov-2025 09:43:32 Europe/Berlin] 2025-11-26 09:43:32 - === ORDER SUCCESS ===
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - === ORDER PROCESS START ===
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - User ID: 4
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Raw input: {"from_cart":false,"id_produk":2,"quantity":1,"full_name":"hermawan","email":"Hermawan@gmail.com","phone":"081340987263","address":"M","city":"Gresik","province":"Jawa Timur","postal_code":"61175","payment_method":"gopay","notes":"","total_price":358000,"shipping_cost":8000}
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - JSON decoded successfully
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Input keys: from_cart, id_produk, quantity, full_name, email, phone, address, city, province, postal_code, payment_method, notes, total_price, shipping_cost
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Database config loaded
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Midtrans config not found
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Database connected successfully
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Order created - ID: 2
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - Stock updated
+[26-Nov-2025 09:43:51 Europe/Berlin] 2025-11-26 09:43:51 - === ORDER SUCCESS ===
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - === ORDER PROCESS START ===
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - User ID: 4
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Raw input: {"from_cart":false,"id_produk":2,"quantity":1,"full_name":"hermawan","email":"Hermawan@gmail.com","phone":"081340987263","address":"M","city":"Gresik","province":"Jawa Timur","postal_code":"61175","payment_method":"gopay","notes":"","total_price":358000,"shipping_cost":8000}
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - JSON decoded successfully
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Input keys: from_cart, id_produk, quantity, full_name, email, phone, address, city, province, postal_code, payment_method, notes, total_price, shipping_cost
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Database config loaded
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Midtrans config not found
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Database connected successfully
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Processing SINGLE PRODUCT checkout
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Single product - ID: 2, Qty: 1, Total: 358000
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Order created - ID: 3
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - Stock updated
+[26-Nov-2025 09:59:43 Europe/Berlin] 2025-11-26 09:59:43 - === ORDER SUCCESS ===

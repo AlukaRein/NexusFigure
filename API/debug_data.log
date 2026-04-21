@@ -1,0 +1,44 @@
+JSON Decoded: Array
+(
+    [from_cart] => 
+    [product_id] => 2
+    [quantity] => 1
+    [full_name] => hermawan
+    [email] => Hermawan@gmail.com
+    [phone] => 081340987263
+    [address] => dasd
+    [city] => Gresik
+    [province] => Jawa Timur
+    [postal_code] => 61175
+    [payment_method] => qris
+    [notes] => 
+    [total_price] => 358000
+    [shipping_cost] => 8000
+)
+
+
+Raw Input Length: 278
+Raw Input: {"from_cart":false,"product_id":2,"quantity":1,"full_name":"hermawan","email":"Hermawan@gmail.com","phone":"081340987263","address":"dasd","city":"Gresik","province":"Jawa Timur","postal_code":"61175","payment_method":"qris","notes":"","total_price":358000,"shipping_cost":8000}
+
+JSON Decoded: Array
+(
+    [from_cart] => 
+    [product_id] => 2
+    [quantity] => 1
+    [full_name] => hermawan
+    [email] => Hermawan@gmail.com
+    [phone] => 081340987263
+    [address] => sSASD
+    [city] => Gresik
+    [province] => Jawa Timur
+    [postal_code] => 61175
+    [payment_method] => qris
+    [notes] => 
+    [total_price] => 358000
+    [shipping_cost] => 8000
+)
+
+
+Raw Input Length: 279
+Raw Input: {"from_cart":false,"product_id":2,"quantity":1,"full_name":"hermawan","email":"Hermawan@gmail.com","phone":"081340987263","address":"sSASD","city":"Gresik","province":"Jawa Timur","postal_code":"61175","payment_method":"qris","notes":"","total_price":358000,"shipping_cost":8000}
+
